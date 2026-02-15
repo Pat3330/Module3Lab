@@ -14,7 +14,7 @@ public class HelloApplication extends Application {
                 HelloApplication.class.getResource("hello-view.fxml")
         );
         Scene scene = new Scene(fxmlLoader.load(), 400, 600);
-        stage.setTitle("CSC311 GUI Basics");
+
         stage.setScene(scene);
         stage.show();
     }
