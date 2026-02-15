@@ -1,0 +1,5 @@
+.name-label {
+    -fx-font-size: 36;
+    -fx-text-fill: red;
+    -fx-font-weight: bold;
+}
